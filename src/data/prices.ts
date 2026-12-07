@@ -11,7 +11,7 @@
 
 export const PRICE_SNAPSHOT = {
   /** ISO date the snapshot was taken. Shown to the user, so it stays honest. */
-  fetchedAt: '2026-12-06',
+  fetchedAt: '2026-12-07',
   /** Steam store region the prices were quoted for. */
   region: 'MY',
   /** ISO 4217 code the Steam prices are quoted in, e.g. MYR. */
@@ -21,7 +21,7 @@ export const PRICE_SNAPSHOT = {
    * Null when unavailable, in which case the UI shows the USD figure alone
    * rather than an invented conversion.
    */
-  usdRate: 4.184585,
+  usdRate: 4.187822,
 } as const;
 
 /**
@@ -177,8 +177,8 @@ export const PRICES: Record<string, readonly PriceOffer[]> = {
   'cyberpunk-2077': [['Steam', 6570, 21900, 70, 'MYR'], ['PlayStation', 13144, 13144, 0, 'MYR']],
   'dandara': [['Steam', 3850, 3850, 0, 'MYR']],
   'dark-souls-iii': [['Steam', 8500, 17000, 50, 'MYR'], ['PlayStation', 21396, 21396, 0, 'MYR']],
-  'darkest-dungeon': [['Steam', 898, 5990, 85, 'MYR'], ['Nintendo', 2499, 2499, 0, 'USD']],
-  'darkest-dungeon-ii': [['Steam', 2759, 8900, 69, 'MYR'], ['Nintendo', 3999, 3999, 0, 'USD']],
+  'darkest-dungeon': [['Steam', 5990, 5990, 0, 'MYR'], ['Nintendo', 2499, 2499, 0, 'USD']],
+  'darkest-dungeon-ii': [['Steam', 8900, 8900, 0, 'MYR'], ['Nintendo', 3999, 3999, 0, 'USD']],
   'darktide': [['Steam', 3225, 12900, 75, 'MYR']],
   'dave-the-diver': [['Steam', 4900, 4900, 0, 'MYR'], ['PlayStation', 2000, 2000, 0, 'MYR'], ['Nintendo', 1999, 1999, 0, 'USD']],
   'days-gone': [['Steam', 16900, 16900, 0, 'MYR'], ['PlayStation', 16900, 16900, 0, 'MYR']],
@@ -228,7 +228,7 @@ export const PRICES: Record<string, readonly PriceOffer[]> = {
   'dragon-age-inquisition': [['Steam', 13900, 13900, 0, 'MYR'], ['PlayStation', 2012, 8049, 75, 'MYR']],
   'dragon-quest-xi': [['Steam', 16900, 16900, 0, 'MYR'], ['Nintendo', 3999, 3999, 0, 'USD']],
   'dragons-dogma-2': [['Steam', 10192, 13590, 25, 'MYR'], ['PlayStation', 1000, 1000, 0, 'MYR']],
-  'dragons-dogma-dark-arisen': [['Steam', 1630, 10190, 84, 'MYR'], ['PlayStation', 13755, 13755, 0, 'MYR'], ['Nintendo', 499, 2999, 83, 'USD']],
+  'dragons-dogma-dark-arisen': [['Steam', 1630, 10190, 84, 'MYR'], ['PlayStation', 13755, 13755, 0, 'MYR'], ['Nintendo', 2999, 2999, 0, 'USD']],
   'dread-delusion': [['Steam', 7800, 7800, 0, 'MYR']],
   'dredge': [['Steam', 3480, 8700, 60, 'MYR'], ['PlayStation', 2038, 2038, 0, 'MYR'], ['Nintendo', 2499, 2499, 0, 'USD']],
   'duck-detective': [['Steam', 1337, 2675, 50, 'MYR'], ['Nintendo', 999, 999, 0, 'USD']],
@@ -304,7 +304,7 @@ export const PRICES: Record<string, readonly PriceOffer[]> = {
   'granblue-fantasy-relink': [['Steam', 10985, 16900, 35, 'MYR'], ['PlayStation', 400, 400, 0, 'MYR']],
   'grand-theft-auto-v': [['Steam', 8228, 18700, 56, 'MYR'], ['PlayStation', 2100, 2100, 0, 'MYR']],
   'graveyard-keeper': [['Steam', 4900, 4900, 0, 'MYR'], ['Nintendo', 1999, 1999, 0, 'USD']],
-  'green-hell': [['Steam', 4400, 4400, 0, 'MYR'], ['PlayStation', 3973, 3973, 0, 'MYR'], ['Nintendo', 2499, 2499, 0, 'USD']],
+  'green-hell': [['Steam', 440, 4400, 90, 'MYR'], ['PlayStation', 3973, 3973, 0, 'MYR'], ['Nintendo', 2499, 2499, 0, 'USD']],
   'griftlands': [['Steam', 824, 2749, 70, 'MYR'], ['Nintendo', 1999, 1999, 0, 'USD']],
   'grim-dawn': [['Steam', 5849, 5849, 0, 'MYR']],
   'grime': [['Steam', 1760, 4400, 60, 'MYR']],
@@ -366,7 +366,7 @@ export const PRICES: Record<string, readonly PriceOffer[]> = {
   'jackbox-party-pack-10': [['Steam', 7200, 7200, 0, 'MYR'], ['Nintendo', 2999, 2999, 0, 'USD']],
   'journey': [['Steam', 4000, 4000, 0, 'MYR'], ['PlayStation', 2750, 5500, 50, 'MYR']],
   'judgment': [['Steam', 12900, 12900, 0, 'MYR'], ['PlayStation', 7030, 7030, 0, 'MYR']],
-  'jurassic-world-evolution-2': [['Steam', 3375, 13500, 75, 'MYR']],
+  'jurassic-world-evolution-2': [['Steam', 3375, 13500, 75, 'MYR'], ['PlayStation', 3973, 3973, 0, 'MYR']],
   'jusant': [['Steam', 9374, 9374, 0, 'MYR'], ['PlayStation', 10087, 10087, 0, 'MYR']],
   'just-dance-2024': [['PlayStation', 16900, 16900, 0, 'MYR']],
   'katamari-damacy-reroll': [['Steam', 5900, 5900, 0, 'MYR'], ['Nintendo', 2999, 2999, 0, 'USD']],
@@ -398,7 +398,7 @@ export const PRICES: Record<string, readonly PriceOffer[]> = {
   'little-nightmares-2': [['Steam', 9900, 9900, 0, 'MYR'], ['PlayStation', 11900, 11900, 0, 'MYR'], ['Nintendo', 2999, 2999, 0, 'USD']],
   'little-nightmares-3': [['Steam', 11900, 11900, 0, 'MYR'], ['Nintendo', 3999, 3999, 0, 'USD']],
   'littlewood': [['Steam', 3850, 3850, 0, 'MYR'], ['Nintendo', 1499, 1499, 0, 'USD']],
-  'lonely-mountains-downhill': [['Steam', 980, 4900, 80, 'MYR'], ['PlayStation', 8049, 8049, 0, 'MYR'], ['Nintendo', 1999, 1999, 0, 'USD']],
+  'lonely-mountains-downhill': [['Steam', 4900, 4900, 0, 'MYR'], ['PlayStation', 8049, 8049, 0, 'MYR'], ['Nintendo', 1999, 1999, 0, 'USD']],
   'loop-hero': [['Steam', 3850, 3850, 0, 'MYR'], ['Nintendo', 1499, 1499, 0, 'USD']],
   'lorelei-and-the-laser-eyes': [['Steam', 2360, 5900, 60, 'MYR'], ['PlayStation', 10087, 10087, 0, 'MYR'], ['Nintendo', 2499, 2499, 0, 'USD']],
   'lorns-lure': [['Steam', 3850, 3850, 0, 'MYR']],
@@ -448,7 +448,7 @@ export const PRICES: Record<string, readonly PriceOffer[]> = {
   'moon-remix-rpg': [['Steam', 3800, 3800, 0, 'MYR'], ['Nintendo', 1899, 1899, 0, 'USD']],
   'moonlighter': [['Steam', 3900, 3900, 0, 'MYR'], ['Nintendo', 2499, 2499, 0, 'USD']],
   'moonstone-island': [['Steam', 4900, 4900, 0, 'MYR'], ['Nintendo', 1999, 1999, 0, 'USD']],
-  'mortal-kombat-1': [['Steam', 3720, 24800, 85, 'MYR'], ['PlayStation', 24800, 24800, 0, 'MYR'], ['Nintendo', 599, 3999, 85, 'USD']],
+  'mortal-kombat-1': [['Steam', 3720, 24800, 85, 'MYR'], ['PlayStation', 2200, 2200, 0, 'MYR'], ['Nintendo', 599, 3999, 85, 'USD']],
   'mother-russia-bleeds': [['Steam', 3850, 3850, 0, 'MYR'], ['Nintendo', 199, 1499, 87, 'USD']],
   'mouthwashing': [['Steam', 2040, 3400, 40, 'MYR']],
   'moving-out': [['Steam', 5900, 5900, 0, 'MYR'], ['PlayStation', 1324, 1324, 0, 'MYR'], ['Nintendo', 249, 2499, 90, 'USD']],
