@@ -11,7 +11,7 @@
 
 export const PRICE_SNAPSHOT = {
   /** ISO date the snapshot was taken. Shown to the user, so it stays honest. */
-  fetchedAt: '2026-12-23',
+  fetchedAt: '2026-12-24',
   /** Steam store region the prices were quoted for. */
   region: 'MY',
   /** ISO 4217 code the Steam prices are quoted in, e.g. MYR. */
@@ -21,7 +21,7 @@ export const PRICE_SNAPSHOT = {
    * Null when unavailable, in which case the UI shows the USD figure alone
    * rather than an invented conversion.
    */
-  usdRate: 4.17575,
+  usdRate: 4.169958,
 } as const;
 
 /**
@@ -84,7 +84,7 @@ export const PRICES: Record<string, readonly PriceOffer[]> = {
   'astro-colony': [['Steam', 2114, 4699, 55, 'MYR']],
   'astroneer': [['Steam', 720, 7200, 90, 'MYR'], ['PlayStation', 1200, 1200, 0, 'MYR'], ['Nintendo', 299, 2999, 90, 'USD']],
   'avowed': [['Steam', 8995, 17990, 50, 'MYR']],
-  'axiom-verge': [['Steam', 950, 3800, 75, 'MYR'], ['Nintendo', 499, 1999, 75, 'USD']],
+  'axiom-verge': [['Steam', 950, 3800, 75, 'MYR']],
   'baba-is-you': [['Steam', 2240, 3200, 30, 'MYR'], ['Nintendo', 1500, 1500, 0, 'USD']],
   'baby-steps': [['Steam', 2450, 4900, 50, 'MYR']],
   'back-4-blood': [['Steam', 2050, 20500, 90, 'MYR'], ['PlayStation', 2587, 25879, 90, 'MYR']],
@@ -124,7 +124,7 @@ export const PRICES: Record<string, readonly PriceOffer[]> = {
   'brawlhalla': [['Steam', 0, 0, 0, 'MYR'], ['PlayStation', 0, 0, 0, 'USD'], ['Nintendo', 0, 0, 0, 'USD']],
   'breathedge': [['Steam', 590, 5900, 90, 'MYR'], ['Nintendo', 249, 2499, 90, 'USD']],
   'broforce': [['Steam', 770, 3850, 80, 'MYR'], ['Nintendo', 199, 1499, 87, 'USD']],
-  'brotato': [['Steam', 839, 1399, 40, 'MYR'], ['Nintendo', 499, 499, 0, 'USD']],
+  'brotato': [['Steam', 839, 1399, 40, 'MYR'], ['Nintendo', 349, 499, 30, 'USD']],
   'bug-fables': [['Steam', 1960, 4900, 60, 'MYR'], ['Nintendo', 999, 2499, 60, 'USD']],
   'burnout-paradise': [['Steam', 1975, 7900, 75, 'MYR'], ['PlayStation', 8559, 8559, 0, 'MYR'], ['Nintendo', 2999, 2999, 0, 'USD']],
   'call-of-duty-black-ops-6': [['Steam', 13300, 33250, 60, 'MYR'], ['PlayStation', 950, 950, 0, 'MYR']],
@@ -150,7 +150,7 @@ export const PRICES: Record<string, readonly PriceOffer[]> = {
   'clubhouse-games': [['Nintendo', 3999, 3999, 0, 'USD']],
   'cobalt-core': [['Steam', 1960, 4900, 60, 'MYR'], ['Nintendo', 999, 1999, 50, 'USD']],
   'cocoon': [['Steam', 2360, 5900, 60, 'MYR'], ['PlayStation', 4034, 10087, 60, 'MYR'], ['Nintendo', 999, 2499, 60, 'USD']],
-  'coffee-talk': [['Steam', 1700, 3400, 50, 'MYR'], ['PlayStation', 6011, 6011, 0, 'MYR'], ['Nintendo', 1299, 1299, 0, 'USD']],
+  'coffee-talk': [['Steam', 1700, 3400, 50, 'MYR'], ['Nintendo', 1299, 1299, 0, 'USD']],
   'cogmind': [['Steam', 5490, 6100, 10, 'MYR']],
   'company-of-heroes-3': [['Steam', 4257, 12900, 67, 'MYR']],
   'content-warning': [['Steam', 1239, 1999, 38, 'MYR']],
@@ -189,7 +189,7 @@ export const PRICES: Record<string, readonly PriceOffer[]> = {
   'death-s-door': [['Steam', 980, 4900, 80, 'MYR'], ['PlayStation', 2012, 8049, 75, 'MYR'], ['Nintendo', 349, 1999, 83, 'USD']],
   'death-stranding': [['Steam', 3975, 15900, 75, 'MYR'], ['PlayStation', 21294, 21294, 0, 'MYR']],
   'death-stranding-2': [['Steam', 20033, 29900, 33, 'MYR'], ['PlayStation', 4000, 4000, 0, 'MYR']],
-  'deathloop': [['Steam', 5020, 25100, 80, 'MYR'], ['PlayStation', 25370, 25370, 0, 'MYR']],
+  'deathloop': [['Steam', 5020, 25100, 80, 'MYR'], ['PlayStation', 4024, 8049, 50, 'MYR']],
   'deaths-gambit-afterlife': [['Steam', 2360, 5900, 60, 'MYR'], ['Nintendo', 799, 1999, 60, 'USD']],
   'deep-rock-galactic': [['Steam', 2070, 6900, 70, 'MYR'], ['PlayStation', 611, 2038, 70, 'MYR']],
   'deep-rock-galactic-survivor': [['Steam', 1624, 3249, 50, 'MYR']],
@@ -312,9 +312,9 @@ export const PRICES: Record<string, readonly PriceOffer[]> = {
   'grounded': [['Steam', 5196, 12990, 60, 'MYR'], ['PlayStation', 6887, 17218, 60, 'MYR'], ['Nintendo', 1599, 3999, 60, 'USD']],
   'guacamelee-2': [['Steam', 1174, 4699, 75, 'MYR'], ['PlayStation', 9068, 9068, 0, 'MYR'], ['Nintendo', 499, 1999, 75, 'USD']],
   'guild-wars-2': [['Steam', 0, 0, 0, 'MYR']],
-  'guilty-gear-strive': [['Steam', 7950, 15900, 50, 'MYR'], ['PlayStation', 17900, 17900, 0, 'MYR']],
-  'hades': [['Steam', 1525, 6100, 75, 'MYR'], ['PlayStation', 10087, 10087, 0, 'MYR'], ['Nintendo', 2499, 2499, 0, 'USD']],
-  'hades-ii': [['Steam', 4320, 7200, 40, 'MYR'], ['Nintendo', 2999, 2999, 0, 'USD']],
+  'guilty-gear-strive': [['Steam', 15900, 15900, 0, 'MYR'], ['PlayStation', 17900, 17900, 0, 'MYR']],
+  'hades': [['Steam', 1525, 6100, 75, 'MYR'], ['PlayStation', 10087, 10087, 0, 'MYR'], ['Nintendo', 624, 2499, 75, 'USD']],
+  'hades-ii': [['Steam', 4320, 7200, 40, 'MYR'], ['Nintendo', 1799, 2999, 40, 'USD']],
   'half-life-2': [['Steam', 459, 2299, 80, 'MYR']],
   'half-life-alyx': [['Steam', 3249, 12999, 75, 'MYR']],
   'halls-of-torment': [['Steam', 1499, 1999, 25, 'MYR']],
@@ -383,7 +383,7 @@ export const PRICES: Record<string, readonly PriceOffer[]> = {
   'knock-on-the-coffin-lid': [['Steam', 2200, 4400, 50, 'MYR']],
   'lake': [['Steam', 1170, 3900, 70, 'MYR'], ['Nintendo', 1099, 1999, 45, 'USD']],
   'last-epoch': [['Steam', 5880, 8400, 30, 'MYR']],
-  'lawn-mowing-simulator': [['Steam', 1280, 6400, 80, 'MYR'], ['PlayStation', 2038, 2038, 0, 'MYR'], ['Nintendo', 1999, 1999, 0, 'USD']],
+  'lawn-mowing-simulator': [['Steam', 1280, 6400, 80, 'MYR'], ['PlayStation', 2038, 2038, 0, 'MYR'], ['Nintendo', 799, 1999, 60, 'USD']],
   'left-4-dead-2': [['Steam', 459, 2299, 80, 'MYR']],
   'lethal-company': [['Steam', 2675, 2675, 0, 'MYR']],
   'lethal-league-blaze': [['Steam', 1950, 3900, 50, 'MYR'], ['Nintendo', 999, 1999, 50, 'USD']],
@@ -526,7 +526,7 @@ export const PRICES: Record<string, readonly PriceOffer[]> = {
   'pokemon-scarlet-violet': [['Nintendo', 5999, 5999, 0, 'USD']],
   'poly-bridge-3': [['Steam', 1470, 4900, 70, 'MYR'], ['Nintendo', 999, 1999, 50, 'USD']],
   'portal-2': [['Steam', 459, 2299, 80, 'MYR']],
-  'post-void': [['Steam', 595, 850, 30, 'MYR'], ['Nintendo', 299, 599, 50, 'USD']],
+  'post-void': [['Steam', 595, 850, 30, 'MYR']],
   'potion-craft': [['Steam', 1960, 4900, 60, 'MYR'], ['PlayStation', 8049, 8049, 0, 'MYR'], ['Nintendo', 1999, 1999, 0, 'USD']],
   'powerwash-simulator': [['Steam', 4360, 10900, 60, 'MYR'], ['Nintendo', 999, 2499, 60, 'USD']],
   'prey-2017': [['Steam', 2370, 11850, 80, 'MYR'], ['PlayStation', 8253, 8253, 0, 'MYR']],
@@ -789,7 +789,7 @@ export const PRICES: Record<string, readonly PriceOffer[]> = {
   'xenoblade-chronicles-3': [['Nintendo', 5999, 5999, 0, 'USD']],
   'xenoblade-chronicles-definitive': [['Nintendo', 5999, 5999, 0, 'USD']],
   'yakuza-0': [['Steam', 6360, 15900, 60, 'MYR']],
-  'ynglet': [['Steam', 999, 1999, 50, 'MYR'], ['Nintendo', 479, 799, 40, 'USD']],
+  'ynglet': [['Steam', 999, 1999, 50, 'MYR']],
   'yokus-island-express': [['Steam', 1380, 6900, 80, 'MYR'], ['Nintendo', 1999, 1999, 0, 'USD']],
   'zelda-breath-of-the-wild': [['Nintendo', 5999, 5999, 0, 'USD']],
   'zelda-echoes-of-wisdom': [['Nintendo', 5999, 5999, 0, 'USD']],
