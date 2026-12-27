@@ -11,7 +11,7 @@
 
 export const PRICE_SNAPSHOT = {
   /** ISO date the snapshot was taken. Shown to the user, so it stays honest. */
-  fetchedAt: '2026-12-26',
+  fetchedAt: '2026-12-27',
   /** Steam store region the prices were quoted for. */
   region: 'MY',
   /** ISO 4217 code the Steam prices are quoted in, e.g. MYR. */
@@ -21,7 +21,7 @@ export const PRICE_SNAPSHOT = {
    * Null when unavailable, in which case the UI shows the USD figure alone
    * rather than an invented conversion.
    */
-  usdRate: 4.158549,
+  usdRate: 4.158475,
 } as const;
 
 /**
@@ -388,7 +388,7 @@ export const PRICES: Record<string, readonly PriceOffer[]> = {
   'lethal-company': [['Steam', 2675, 2675, 0, 'MYR']],
   'lethal-league-blaze': [['Steam', 1950, 3900, 50, 'MYR'], ['Nintendo', 999, 1999, 50, 'USD']],
   'lies-of-p': [['Steam', 12700, 25400, 50, 'MYR'], ['PlayStation', 5094, 5094, 0, 'MYR']],
-  'life-is-strange': [['Steam', 0, 0, 0, 'MYR'], ['PlayStation', 0, 0, 0, 'MYR']],
+  'life-is-strange': [['Steam', 0, 0, 0, 'MYR'], ['PlayStation', 5604, 5604, 0, 'MYR']],
   'life-is-strange-true-colors': [['Steam', 7470, 24900, 70, 'MYR'], ['PlayStation', 1630, 1630, 0, 'MYR'], ['Nintendo', 1799, 5999, 70, 'USD']],
   'lightyear-frontier': [['Steam', 5760, 7200, 20, 'MYR']],
   'like-a-dragon-infinite-wealth': [['Steam', 4780, 23900, 80, 'MYR'], ['PlayStation', 1018, 1018, 0, 'MYR']],
@@ -407,7 +407,7 @@ export const PRICES: Record<string, readonly PriceOffer[]> = {
   'luigis-mansion-3': [['Nintendo', 5999, 5999, 0, 'USD']],
   'lunacid': [['Steam', 3600, 3600, 0, 'MYR']],
   'madden-nfl-25': [['PlayStation', 4800, 4800, 0, 'MYR']],
-  'mafia-definitive-edition': [['Steam', 1935, 12900, 85, 'MYR']],
+  'mafia-definitive-edition': [['Steam', 1935, 12900, 85, 'MYR'], ['PlayStation', 2685, 17900, 85, 'MYR']],
   'magicka-2': [['Steam', 1300, 5200, 75, 'MYR']],
   'manifold-garden': [['Steam', 1225, 4900, 75, 'MYR'], ['PlayStation', 8049, 8049, 0, 'MYR'], ['Nintendo', 1999, 1999, 0, 'USD']],
   'maquette': [['Steam', 1470, 4900, 70, 'MYR'], ['PlayStation', 2414, 8049, 70, 'MYR'], ['Nintendo', 599, 1999, 70, 'USD']],
