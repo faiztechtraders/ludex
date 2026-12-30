@@ -11,7 +11,7 @@
 
 export const PRICE_SNAPSHOT = {
   /** ISO date the snapshot was taken. Shown to the user, so it stays honest. */
-  fetchedAt: '2026-12-29',
+  fetchedAt: '2026-12-30',
   /** Steam store region the prices were quoted for. */
   region: 'MY',
   /** ISO 4217 code the Steam prices are quoted in, e.g. MYR. */
@@ -21,7 +21,7 @@ export const PRICE_SNAPSHOT = {
    * Null when unavailable, in which case the UI shows the USD figure alone
    * rather than an invented conversion.
    */
-  usdRate: 4.16761,
+  usdRate: 4.159127,
 } as const;
 
 /**
@@ -82,7 +82,7 @@ export const PRICES: Record<string, readonly PriceOffer[]> = {
   'astrea-six-sided-oracles': [['Steam', 3660, 6100, 40, 'MYR'], ['Nintendo', 1623, 2499, 35, 'USD']],
   'astro-bot': [['PlayStation', 5000, 5000, 0, 'MYR']],
   'astro-colony': [['Steam', 2114, 4699, 55, 'MYR']],
-  'astroneer': [['Steam', 720, 7200, 90, 'MYR'], ['PlayStation', 1200, 1200, 0, 'MYR'], ['Nintendo', 299, 2999, 90, 'USD']],
+  'astroneer': [['Steam', 720, 7200, 90, 'MYR'], ['PlayStation', 5000, 5000, 0, 'MYR'], ['Nintendo', 299, 2999, 90, 'USD']],
   'avowed': [['Steam', 8995, 17990, 50, 'MYR']],
   'axiom-verge': [['Steam', 950, 3800, 75, 'MYR'], ['Nintendo', 499, 1999, 75, 'USD']],
   'baba-is-you': [['Steam', 2240, 3200, 30, 'MYR'], ['Nintendo', 1500, 1500, 0, 'USD']],
@@ -230,7 +230,7 @@ export const PRICES: Record<string, readonly PriceOffer[]> = {
   'dragons-dogma-2': [['Steam', 10192, 13590, 25, 'MYR'], ['PlayStation', 800, 1000, 20, 'MYR']],
   'dragons-dogma-dark-arisen': [['Steam', 1630, 10190, 84, 'MYR'], ['PlayStation', 2475, 13755, 82, 'MYR'], ['Nintendo', 2999, 2999, 0, 'USD']],
   'dread-delusion': [['Steam', 3120, 7800, 60, 'MYR']],
-  'dredge': [['Steam', 3480, 8700, 60, 'MYR'], ['PlayStation', 4034, 10087, 60, 'MYR'], ['Nintendo', 999, 2499, 60, 'USD']],
+  'dredge': [['Steam', 3480, 8700, 60, 'MYR'], ['PlayStation', 1019, 2038, 50, 'MYR'], ['Nintendo', 999, 2499, 60, 'USD']],
   'duck-detective': [['Steam', 1337, 2675, 50, 'MYR'], ['Nintendo', 749, 999, 25, 'USD']],
   'duck-game': [['Steam', 1450, 2900, 50, 'MYR']],
   'dusk': [['Steam', 1617, 4900, 67, 'MYR'], ['Nintendo', 999, 1999, 50, 'USD']],
@@ -347,7 +347,7 @@ export const PRICES: Record<string, readonly PriceOffer[]> = {
   'hypnospace-outlaw': [['Steam', 975, 3900, 75, 'MYR'], ['Nintendo', 1999, 1999, 0, 'USD']],
   'hyrule-warriors-age-of-imprisonment': [['Nintendo', 6999, 6999, 0, 'USD']],
   'iconoclasts': [['Steam', 735, 4900, 85, 'MYR'], ['Nintendo', 399, 1999, 80, 'USD']],
-  'ikaruga': [['Steam', 1150, 2300, 50, 'MYR'], ['Nintendo', 1499, 1499, 0, 'USD']],
+  'ikaruga': [['Steam', 1150, 2300, 50, 'MYR'], ['Nintendo', 499, 1499, 67, 'USD']],
   'immortality': [['Steam', 2940, 4900, 40, 'MYR'], ['PlayStation', 8049, 8049, 0, 'MYR']],
   'in-other-waters': [['Steam', 334, 3349, 90, 'MYR'], ['Nintendo', 374, 1499, 75, 'USD']],
   'indiana-jones-great-circle': [['Steam', 14340, 23900, 40, 'MYR'], ['PlayStation', 6230, 8900, 30, 'MYR']],
