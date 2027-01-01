@@ -11,7 +11,7 @@
 
 export const PRICE_SNAPSHOT = {
   /** ISO date the snapshot was taken. Shown to the user, so it stays honest. */
-  fetchedAt: '2026-12-31',
+  fetchedAt: '2027-01-01',
   /** Steam store region the prices were quoted for. */
   region: 'MY',
   /** ISO 4217 code the Steam prices are quoted in, e.g. MYR. */
@@ -21,7 +21,7 @@ export const PRICE_SNAPSHOT = {
    * Null when unavailable, in which case the UI shows the USD figure alone
    * rather than an invented conversion.
    */
-  usdRate: 4.167022,
+  usdRate: 4.179677,
 } as const;
 
 /**
@@ -180,7 +180,7 @@ export const PRICES: Record<string, readonly PriceOffer[]> = {
   'darkest-dungeon': [['Steam', 898, 5990, 85, 'MYR'], ['Nintendo', 374, 2499, 85, 'USD']],
   'darkest-dungeon-ii': [['Steam', 2759, 8900, 69, 'MYR'], ['Nintendo', 1239, 3999, 69, 'USD']],
   'darktide': [['Steam', 3225, 12900, 75, 'MYR']],
-  'dave-the-diver': [['Steam', 2450, 4900, 50, 'MYR'], ['PlayStation', 2000, 2000, 0, 'MYR'], ['Nintendo', 1099, 1999, 45, 'USD']],
+  'dave-the-diver': [['Steam', 2450, 4900, 50, 'MYR'], ['PlayStation', 2038, 2038, 0, 'MYR'], ['Nintendo', 1099, 1999, 45, 'USD']],
   'days-gone': [['Steam', 5577, 16900, 67, 'MYR'], ['PlayStation', 16900, 16900, 0, 'MYR']],
   'dead-by-daylight': [['Steam', 2479, 6199, 60, 'MYR'], ['PlayStation', 5257, 13144, 60, 'MYR'], ['Nintendo', 1199, 2999, 60, 'USD']],
   'dead-cells': [['Steam', 2200, 4400, 50, 'MYR'], ['PlayStation', 10700, 10700, 0, 'MYR'], ['Nintendo', 2499, 2499, 0, 'USD']],
@@ -286,7 +286,7 @@ export const PRICES: Record<string, readonly PriceOffer[]> = {
   'gato-roboto': [['Steam', 326, 2175, 85, 'MYR'], ['Nintendo', 799, 799, 0, 'USD']],
   'gears-5': [['Steam', 2997, 11990, 75, 'MYR']],
   'genesis-noir': [['Steam', 669, 3349, 80, 'MYR'], ['Nintendo', 299, 1499, 80, 'USD']],
-  'ghost-of-tsushima': [['Steam', 12450, 24900, 50, 'MYR'], ['PlayStation', 30465, 30465, 0, 'MYR']],
+  'ghost-of-tsushima': [['Steam', 12450, 24900, 50, 'MYR'], ['PlayStation', 8900, 8900, 0, 'MYR']],
   'ghost-of-yotei': [['PlayStation', 6011, 6011, 0, 'MYR']],
   'ghost-recon-breakpoint': [['Steam', 3780, 18900, 80, 'MYR'], ['PlayStation', 4870, 24351, 80, 'MYR']],
   'ghost-recon-wildlands': [['Steam', 3380, 16900, 80, 'MYR'], ['PlayStation', 2241, 2241, 0, 'MYR']],
@@ -406,7 +406,7 @@ export const PRICES: Record<string, readonly PriceOffer[]> = {
   'luck-be-a-landlord': [['Steam', 1079, 2699, 60, 'MYR'], ['Nintendo', 599, 1499, 60, 'USD']],
   'luigis-mansion-3': [['Nintendo', 5999, 5999, 0, 'USD']],
   'lunacid': [['Steam', 3600, 3600, 0, 'MYR']],
-  'madden-nfl-25': [['PlayStation', 4800, 4800, 0, 'MYR']],
+  'madden-nfl-25': [['PlayStation', 29900, 29900, 0, 'MYR']],
   'mafia-definitive-edition': [['Steam', 1935, 12900, 85, 'MYR'], ['PlayStation', 2685, 17900, 85, 'MYR']],
   'magicka-2': [['Steam', 1300, 5200, 75, 'MYR']],
   'manifold-garden': [['Steam', 1225, 4900, 75, 'MYR'], ['PlayStation', 8049, 8049, 0, 'MYR'], ['Nintendo', 1999, 1999, 0, 'USD']],
@@ -619,7 +619,7 @@ export const PRICES: Record<string, readonly PriceOffer[]> = {
   'sonic-frontiers': [['Steam', 3200, 12800, 75, 'MYR'], ['PlayStation', 3840, 12800, 70, 'MYR'], ['Nintendo', 2399, 3999, 40, 'USD']],
   'sonic-mania': [['Steam', 2250, 9000, 75, 'MYR'], ['PlayStation', 9170, 9170, 0, 'MYR'], ['Nintendo', 799, 1999, 60, 'USD']],
   'sonic-racing-crossworlds': [['Steam', 6400, 12800, 50, 'MYR'], ['PlayStation', 1900, 1900, 0, 'MYR'], ['Nintendo', 1999, 3999, 50, 'USD']],
-  'sonic-x-shadow-generations': [['Steam', 3975, 15900, 75, 'MYR'], ['PlayStation', 1700, 1700, 0, 'MYR']],
+  'sonic-x-shadow-generations': [['Steam', 3975, 15900, 75, 'MYR'], ['PlayStation', 1700, 1700, 0, 'MYR'], ['Nintendo', 4999, 4999, 0, 'USD']],
   'sons-of-the-forest': [['Steam', 1944, 7200, 73, 'MYR']],
   'space-engineers': [['Steam', 4049, 8099, 50, 'MYR'], ['PlayStation', 2038, 2038, 0, 'MYR']],
   'space-marine-2': [['Steam', 4056, 16900, 76, 'MYR']],
@@ -687,7 +687,7 @@ export const PRICES: Record<string, readonly PriceOffer[]> = {
   'the-excavation-of-hobs-barrow': [['Steam', 1120, 3200, 65, 'MYR'], ['Nintendo', 1499, 1499, 0, 'USD']],
   'the-finals': [['Steam', 0, 0, 0, 'MYR'], ['PlayStation', 0, 0, 0, 'USD']],
   'the-forgotten-city': [['Steam', 1424, 9499, 85, 'MYR'], ['PlayStation', 13144, 13144, 0, 'MYR']],
-  'the-house-of-da-vinci': [['Steam', 735, 4900, 85, 'MYR'], ['Nintendo', 999, 999, 0, 'USD']],
+  'the-house-of-da-vinci': [['Steam', 735, 4900, 85, 'MYR'], ['Nintendo', 399, 999, 60, 'USD']],
   'the-last-of-us-part-i': [['Steam', 12450, 24900, 50, 'MYR'], ['PlayStation', 29900, 29900, 0, 'MYR']],
   'the-last-of-us-part-ii': [['Steam', 14003, 20900, 33, 'MYR'], ['PlayStation', 17218, 17218, 0, 'MYR']],
   'the-long-dark': [['Steam', 1225, 4900, 75, 'MYR'], ['Nintendo', 3499, 3499, 0, 'USD']],
